@@ -2,7 +2,7 @@
 
 A real-time chat application built with Spring Boot, WebSocket, and STOMP protocol. This application allows multiple users to join a chat room and exchange messages in real-time.
 
-## 🚀 Features
+## Features
 
 - **Real-time Messaging**: Instant message delivery using WebSocket technology
 - **User Join/Leave Notifications**: Automatic notifications when users join or leave the chat
@@ -11,7 +11,7 @@ A real-time chat application built with Spring Boot, WebSocket, and STOMP protoc
 - **Message History**: View all messages in the current session
 - **Username-based Chat**: Simple username entry to join the chat room
 
-## 🛠️ Technology Stack
+## Tech Stack
 
 ### Backend
 - **Spring Boot 3.5.4**: Main framework
@@ -27,7 +27,7 @@ A real-time chat application built with Spring Boot, WebSocket, and STOMP protoc
 - **SockJS**: WebSocket client library
 - **STOMP.js**: STOMP client library
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 chatProject/
@@ -54,7 +54,7 @@ chatProject/
 └── README.md                                 # This file
 ```
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -123,7 +123,7 @@ mvnw.cmd spring-boot:run
 - **Chat Page**: Main chat interface with message area
 - **Real-time Updates**: Automatic message display and user notifications
 
-## 🔧 Configuration
+## Configuration
 
 ### Application Properties
 
@@ -140,7 +140,7 @@ spring.application.name=chat
 - **Topic Prefix**: `/topic`
 - **Public Topic**: `/topic/public`
 
-## 🎨 UI Features
+## UI Features
 
 ### Design Highlights
 
@@ -157,7 +157,7 @@ spring.application.name=chat
 - Smooth animations and transitions
 - Modern color scheme and typography
 
-## 🧪 Testing
+## Testing
 
 Run the test suite:
 
@@ -167,7 +167,7 @@ Run the test suite:
 
 The project includes basic Spring Boot context loading tests.
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### Common Issues
 
@@ -192,7 +192,7 @@ The project includes basic Spring Boot context loading tests.
 - Safari 6+
 - Edge 12+
 
-## 📝 API Endpoints
+## API Endpoints
 
 ### WebSocket Endpoints
 
